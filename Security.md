@@ -8,3 +8,5 @@ SYSADMIN- System administrator can create and manage databases and warehouses.
 SECURITYADMIN - Security administrator can manage security aspects of the account.
 
 USERADMIN - User administrator can create and manage users and roles
+
+Discretionary Access Control (DAC) - you create it, you own it
