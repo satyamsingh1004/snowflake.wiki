@@ -3,3 +3,5 @@
   (Adding temporary teams, made up of a collection of temporary workers). If multi-cluster scaling out takes place, clusters are added for the period of
   demand and then clusters are removed (snap back) when demand decreases. (Removing temporary teams). The number of servers in the original cluster 
   dictates the number of servers in each cluster during periods where the warehouse scales out by adding clusters. 
+
+* Snowflake recommends always starting with eXtra-Small warehouses and only scaling up if you find a compelling reason do that. 
