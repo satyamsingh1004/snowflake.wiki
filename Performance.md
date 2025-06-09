@@ -1,0 +1,5 @@
+* Scaling In and Out: 
+  If multi-cluster/elastic warehousing is available (Enterprise edition or above) a warehouse is capable of scaling out in times of increased demand. 
+  (Adding temporary teams, made up of a collection of temporary workers). If multi-cluster scaling out takes place, clusters are added for the period of
+  demand and then clusters are removed (snap back) when demand decreases. (Removing temporary teams). The number of servers in the original cluster 
+  dictates the number of servers in each cluster during periods where the warehouse scales out by adding clusters. 
