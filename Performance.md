@@ -7,3 +7,6 @@
 * Snowflake recommends always starting with eXtra-Small warehouses and only scaling up if you find a compelling reason do that. 
   XS warehouses cost less than five dollars to run for an hour. Our biggest warehouse, the 6XL, costs over 500 times that amount, because it's like   
   running 512 XS warehouses at one time. 
+
+* These cost administrators will also be able to calculate whether a change in warehouse size will result in enough time savings to justify the costs   
+  incurred or even balance them out. 
