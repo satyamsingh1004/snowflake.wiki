@@ -5,3 +5,5 @@
   dictates the number of servers in each cluster during periods where the warehouse scales out by adding clusters. 
 
 * Snowflake recommends always starting with eXtra-Small warehouses and only scaling up if you find a compelling reason do that. 
+  XS warehouses cost less than five dollars to run for an hour. Our biggest warehouse, the 6XL, costs over 500 times that amount, because it's like   
+  running 512 XS warehouses at one time. 
