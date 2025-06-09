@@ -1,0 +1,1 @@
+* A small warehouse has one cluster made up of just a few servers. A larger warehouse has one cluster, made up of more servers.
