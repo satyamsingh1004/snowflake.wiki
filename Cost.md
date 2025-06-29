@@ -1,0 +1,1 @@
+* The total cost of using Snowflake is the aggregate of the cost of using **data transfer**, **storage**, and **compute resources**. 
